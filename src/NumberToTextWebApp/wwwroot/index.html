@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Number to Text</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Number to Text</h1>
+    <p class="hint">Enter a value like <code>123.45</code> and convert it to currency text.</p>
+
+    <div class="card">
+      <label for="input">Number</label>
+      <input id="input" type="text" inputmode="decimal" placeholder="123.45" value="123.45" />
+      <div class="actions">
+        <button id="convertBtn">Convert</button>
+        <button id="clearBtn" class="secondary">Clear</button>
+      </div>
+
+      <label for="output">Output</label>
+      <textarea id="output" rows="4" readonly></textarea>
+
+      <div id="error" class="error" aria-live="polite"></div>
+    </div>
+
+    <footer>
+      <small>Server endpoint: <code>POST /api/number-to-text</code></small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
